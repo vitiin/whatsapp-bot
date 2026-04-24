@@ -1,0 +1,84 @@
+{
+  "companyName": "Mega Forros",
+  "contacts": {
+    "phone": "(17) 3519-4545",
+    "whatsapp": "(17) 9 9650-7003",
+    "email": "vendas@megaforros.com.br"
+  },
+  "humanServiceHours": "um consultor retorna em horario comercial",
+  "questions": {
+    "product": "Qual produto voce precisa?",
+    "measurement": "Qual a metragem ou quantidade aproximada?",
+    "location": "Qual sua cidade e bairro para entrega ou atendimento?",
+    "name": "Perfeito. Qual o seu nome?"
+  },
+  "messages": {
+    "introHelp": "Vou te ajudar a adiantar seu orcamento.",
+    "mediaReceived": "Recebi seu arquivo, obrigado.",
+    "forwardToConsultant": "Vou repassar para o consultor.",
+    "genericReceived": "Recebi sua mensagem.",
+    "noPrice": "Os precos dependem da metragem e das especificacoes do pedido.",
+    "missingData": "Ainda preciso de alguns dados para encaminhar seu atendimento.",
+    "summaryTitle": "Perfeito. Confirmei os dados para o consultor:",
+    "humanReturn": "Um consultor da Mega Forros vai entrar em contato em breve,",
+    "moreDetails": "Se quiser, pode mandar mais detalhes que eu repasso para o consultor."
+  },
+  "products": [
+    {
+      "name": "forro pvc",
+      "aliases": ["pvc", "forro de pvc"]
+    },
+    {
+      "name": "divisoria",
+      "aliases": ["divisorias", "divisoria drywall"]
+    },
+    {
+      "name": "gesso acartonado",
+      "aliases": ["drywall", "gesso", "forro de gesso"]
+    },
+    {
+      "name": "forro removivel",
+      "aliases": ["forro mineral", "removivel"]
+    },
+    {
+      "name": "placa cimenticia",
+      "aliases": ["placa cimenticia", "cimento"]
+    },
+    {
+      "name": "piso laminado",
+      "aliases": ["laminado", "piso"]
+    },
+    {
+      "name": "esquadrias de aluminio",
+      "aliases": ["aluminio", "esquadria", "janela de aluminio"]
+    },
+    {
+      "name": "vidro temperado",
+      "aliases": ["vidro", "temperado"]
+    },
+    {
+      "name": "vidro para box",
+      "aliases": ["box", "vidro box"]
+    },
+    {
+      "name": "chapa acrilica",
+      "aliases": ["acrilico", "chapa"]
+    },
+    {
+      "name": "porta sanfonada",
+      "aliases": ["porta", "sanfonada"]
+    },
+    {
+      "name": "persiana",
+      "aliases": ["persianas"]
+    },
+    {
+      "name": "fechamento para pia",
+      "aliases": ["pia", "fechamento de pia"]
+    },
+    {
+      "name": "tela mosquiteira",
+      "aliases": ["mosquiteira", "tela"]
+    }
+  ]
+}
